@@ -15,6 +15,20 @@ A few merged changes, with links to the actual work:
 | **Autentico** | [Kept query-string secrets out of request logs](https://github.com/eugenioenko/autentico/pull/490), with regression coverage for reset tokens, authorization codes, and other sensitive values. |
 | **Guardian Protocol** | [Gave an AI-agent exfiltration test its own attack scenario](https://github.com/guardianprotocol-ai/registry/pull/182), including a separate canary, judge, and regression test to keep it distinct from another scenario. |
 
+| **SkillShield** | [Improved detection of quoted pip executable paths](https://github.com/obielin/skillshield/pull/96) in security scanning rules. |
+| **Rhinotape** | [Added context-managed resource cleanup](https://github.com/Hoaiduc195/rhinotape/pull/60) for remote and tiered stores, and [fixed single-cassette summaries and budget enforcement](https://github.com/Hoaiduc195/rhinotape/pull/59). |
+
+### Recent contributions under review
+
+- **[More-itertools](https://github.com/more-itertools/more-itertools/pull/1359):** Negative-repeat input validation for `random_product`.
+- **[SkillShield](https://github.com/obielin/skillshield/pull/220):** Security scanning of decoded MCP tool metadata with bounded decoding.
+- **[MalGuard](https://github.com/MalGuard/malguard-core/pull/133):** Read-only URLhaus threat-intelligence integration with consent checks, response validation, and regression coverage.
+- **JamJet Guardrails:** [Registry name validation](https://github.com/jamjet-labs/jamjet-guardrails/pull/66), [decorated-function guidance](https://github.com/jamjet-labs/jamjet-guardrails/pull/65), and [unsupported message-batch handling](https://github.com/jamjet-labs/jamjet-guardrails/pull/67).
+
+## Responsible security research
+
+Earned a **$200 bug bounty from Metaculus** for a responsibly disclosed metadata-filtering issue identified through local Python/Django source-code review. Reproduced the issue with synthetic data and prepared a proposed fix with regression tests. The report was assessed as low impact by the maintainers.
+
 ## What I’m building
 
 **[SignalF0rge](https://github.com/arin30/SignalF0rge)**  
