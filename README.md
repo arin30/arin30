@@ -6,7 +6,7 @@ I’m a UC Santa Cruz Computer Science graduate focused on security operations a
 
 ## My open source contributions
 
-As of December 23, 2026, [GitHub search](https://github.com/search?q=author%3Aarin30+is%3Apr+-user%3Aarin30&type=pullrequests) shows 123 external pull requests across 70 repositories. Of those, 84 merged, 23 remain open, and 16 closed without merging.
+As of December 23, 2026, [GitHub search](https://github.com/search?q=author%3Aarin30+is%3Apr+-user%3Aarin30&type=pullrequests) shows 124 external pull requests across 71 repositories. Of those, 84 merged, 24 remain open, and 16 closed without merging.
 
 Selected merged contributions
 
